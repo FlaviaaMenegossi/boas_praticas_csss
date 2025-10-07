@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Virtual - Exercício BEM</title>
+    <link rel="stylesheet" href="bem/main.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="logo">
+                    <h1 class="logo__text">TechStore</h1>
+                    <p class="logo__subtitle">Sua loja de tecnologia</p>
+                </div>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#" class="nav__link nav__link--active">Início</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Produtos</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Ofertas</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Contato</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <button class="button button--search">
+                        <span class="button__icon">🔍</span>
+                    </button>
+                    <button class="button button--cart">
+                        <span class="button__icon">🛒</span>
+                        <span class="button__badge">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h2 class="hero__title">Ofertas Imperdíveis</h2>
+                <p class="hero__description">Até 50% de desconto em produtos selecionados</p>
+                <button class="button button--primary button--large">Ver Ofertas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filters">
+        <div class="container">
+            <h3 class="filters__title">Filtrar Produtos</h3>
+            <div class="filters__group">
+                <button class="filters__button filters__button--active">Todos</button>
+                <button class="filters__button">Eletrônicos</button>
+                <button class="filters__button">Acessórios</button>
+                <button class="filters__button">Games</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de Produtos -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="products-section__title">Nossos Produtos</h2>
+            <div class="products">
+                <article class="product-card">
+                    <div class="product-card__badge product-card__badge--new">Novo</div>
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/4A90E2/ffffff?text=Notebook" alt="Notebook">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Eletrônicos</span>
+                        <h4 class="product-card__title">Notebook Ultra Pro</h4>
+                        <p class="product-card__description">
+                            Notebook de alta performance com processador Intel i7, 16GB RAM e SSD 512GB
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star">★</span>
+                            <span class="rating__count">(128)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--old">R$ 4.999,00</span>
+                                <span class="price price--current">R$ 3.499,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card product-card--featured">
+                    <div class="product-card__badge product-card__badge--featured">⭐ Destaque</div>
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/E94B3C/ffffff?text=Smartphone" alt="Smartphone">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Eletrônicos</span>
+                        <h4 class="product-card__title">Smartphone Galaxy X</h4>
+                        <p class="product-card__description">
+                            Smartphone com tela AMOLED 6.5", câmera tripla 64MP e bateria de longa duração
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__count">(256)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--old">R$ 2.999,00</span>
+                                <span class="price price--current">R$ 1.999,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__badge product-card__badge--sale">-30%</div>
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/50C878/ffffff?text=Headset" alt="Headset">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Acessórios</span>
+                        <h4 class="product-card__title">Headset Gamer Pro</h4>
+                        <p class="product-card__description">
+                            Headset com som surround 7.1, microfone removível e iluminação RGB personalizável
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star">★</span>
+                            <span class="rating__count">(89)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--old">R$ 599,00</span>
+                                <span class="price price--current">R$ 419,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/9B59B6/ffffff?text=Mouse" alt="Mouse">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Acessórios</span>
+                        <h4 class="product-card__title">Mouse Wireless Premium</h4>
+                        <p class="product-card__description">
+                            Mouse sem fio ergonômico com sensor óptico de alta precisão e bateria recarregável
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star">★</span>
+                            <span class="rating__count">(64)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--current">R$ 149,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__badge product-card__badge--new">Novo</div>
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/F39C12/ffffff?text=Teclado" alt="Teclado">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Acessórios</span>
+                        <h4 class="product-card__title">Teclado Mecânico RGB</h4>
+                        <p class="product-card__description">
+                            Teclado mecânico com switches blue, iluminação RGB e design compacto
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__count">(142)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--current">R$ 349,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__badge product-card__badge--sale">-25%</div>
+                    <img class="product-card__image" src="https://via.placeholder.com/250x200/E74C3C/ffffff?text=Webcam" alt="Webcam">
+                    <div class="product-card__content">
+                        <span class="product-card__category">Eletrônicos</span>
+                        <h4 class="product-card__title">Webcam Full HD</h4>
+                        <p class="product-card__description">
+                            Webcam com resolução 1080p, microfone integrado e ajuste automático de luz
+                        </p>
+                        <div class="product-card__rating">
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star rating__star--filled">★</span>
+                            <span class="rating__star">★</span>
+                            <span class="rating__count">(73)</span>
+                        </div>
+                        <div class="product-card__footer">
+                            <div class="product-card__price">
+                                <span class="price price--old">R$ 399,00</span>
+                                <span class="price price--current">R$ 299,00</span>
+                            </div>
+                            <button class="button button--primary button--small">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__content">
+                <h3 class="newsletter__title">Receba nossas ofertas</h3>
+                <p class="newsletter__description">Cadastre-se e receba promoções exclusivas no seu e-mail</p>
+                <form class="newsletter__form">
+                    <input type="email" class="newsletter__input" placeholder="Seu melhor e-mail">
+                    <button type="submit" class="button button--primary">Cadastrar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__column">
+                    <h4 class="footer__title">Sobre Nós</h4>
+                    <p class="footer__text">
+                        A TechStore é sua loja de confiança para produtos de tecnologia com os melhores preços.
+                    </p>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__title">Links Rápidos</h4>
+                    <ul class="footer__list">
+                        <li class="footer__item"><a href="#" class="footer__link">Sobre</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Produtos</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Contato</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__title">Contato</h4>
+                    <ul class="footer__list">
+                        <li class="footer__item">📧 contato@techstore.com</li>
+                        <li class="footer__item">📱 (11) 9999-9999</li>
+                        <li class="footer__item">📍 São Paulo, SP</li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__title">Redes Sociais</h4>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">Facebook</a>
+                        <a href="#" class="footer__social-link">Instagram</a>
+                        <a href="#" class="footer__social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2025 TechStore. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
